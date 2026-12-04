@@ -226,29 +226,35 @@
             "title": "Teknologiakumppanuudet",
             "introduction": [
                 "Omien ohjelmistotuotteidensa ja teknisten palveluidensa rinnalla RoadMinded Systems tekee yhteistyötä valittujen eurooppalaisten teknologiakumppaneiden kanssa tuottaakseen täydentäviä ratkaisuja Taiwanissa ja Aasian-Tyynenmeren alueella.",
-                "Nämä kumppanuudet täydentävät osaamistamme tekoälypohjaisessa infrastruktuuriälykkyydessä, yhdistetyssä liikkuvuudessa ja yhteistyöhön perustuvissa älykkäissä liikennejärjestelmissä (C-ITS)."
+                "Nämä kumppanuudet täydentävät osaamistamme tekoälypohjaisessa infrastruktuurianalytiikassa, verkottuneessa liikenteessä ja yhteistyöhön perustuvissa älykkäissä liikennejärjestelmissä (C-ITS)."
             ],
             "capabilitiesLabel": "Ominaisuudet",
             "websiteButton": "Tutustu verkkosivuun",
             "items": [
                 {
                     "name": "ScanwAi",
-                    "technologyFocus": "Tekoälypohjainen infrastruktuuriäly",
+                    "technologyFocus": "Tekoälypohjainen infrastruktuurianalytiikka",
                     "logoSrc": "/logos/scanwai-1.png",
                     "logoAlt": "ScanwAi-logo",
                     "logoClassName": "h-10 md:h-12",
                     "website": "https://scanwai.com",
-                    "description": "Muunna infrastruktuuridata toimiviksi oivalluksiksi, jotka tukevat turvallisempaa, älykkäämpää ja tehokkaampaa tie- ja lentokenttäinfrastruktuurin kunnossapitoa.",
+                    "description": "Muunna infrastruktuuridata päätöksentekoa tukevaksi tiedoksi, joka mahdollistaa turvallisemman, älykkäämmän ja tehokkaamman tie- ja lentokenttäinfrastruktuurin kunnossapidon.",
                     "bullets": [
                         "Tekoälypohjainen teiden ja infrastruktuurin kuntoseuranta",
                         "Tekoälyavusteinen vaurioiden tunnistus ja kunnossapitotoimien priorisointi",
                         "Reaaliaikainen ja historiallinen infrastruktuurianalytiikka",
-                        "Mobiili kenttätiedon keruu ja omaisuusinventointi"
-                    ]
+                        "Mobiili kenttätiedonkeruu ja omaisuusinventointi"
+                    ],
+                    "featuredVideo": {
+                        "title": "Katso ScanwAi käytännössä",
+                        "url": "https://www.youtube.com/watch?v=kITHz4wagD0",
+                        "thumbnailSrc": "/images/partners/scanwai-video-thumb.jpg",
+                        "thumbnailAlt": "Esittely ScanwAin infrastruktuurianalytiikan teknologiasta"
+                    }
                 },
                 {
                     "name": "Digitraffic",
-                    "technologyFocus": "Verkottunut liikkuvuus ja V2X",
+                    "technologyFocus": "Verkottunut liikenne ja V2X",
                     "logoSrc": "/logos/digitraffic.png",
                     "logoAlt": "Digitraffic-logo",
                     "logoClassName": "h-8 md:h-10",
@@ -257,9 +263,15 @@
                     "bullets": [
                         "Yhteistyöhön perustuvat älykkäät liikennejärjestelmät (C-ITS)",
                         "Reaaliaikainen digitaalinen liikennetilannekuva ja tiedonvaihto",
-                        "Link V2X -ohjelmistomääritelty viestintäalusta",
+                        "Link V2X -ohjelmistopohjainen viestintäalusta",
                         "Avoimet standardit, yhteentoimivuus ja C-ITS-tietoturva"
-                    ]
+                    ],
+                    "featuredVideo": {
+                        "title": "Katso Digitraffic käytännössä",
+                        "url": "https://www.youtube.com/watch?v=BO5I8pRqUg4",
+                        "thumbnailSrc": "/images/partners/digitraffic-video-thumb.jpg",
+                        "thumbnailAlt": "Esittely Digitrafficin digitaalisen liikennetilannekuvan teknologiasta"
+                    }
                 }
             ]
         },

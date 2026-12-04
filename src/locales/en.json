@@ -244,7 +244,13 @@
                         "AI-assisted defect detection and maintenance prioritisation",
                         "Real-time and historical infrastructure analytics",
                         "Mobile field data collection and asset inventory"
-                    ]
+                    ],
+                    "featuredVideo": {
+                        "title": "See ScanwAi in action",
+                        "url": "https://www.youtube.com/watch?v=kITHz4wagD0",
+                        "thumbnailSrc": "/images/partners/scanwai-video-thumb.jpg",
+                        "thumbnailAlt": "ScanwAi infrastructure intelligence technology demonstration"
+                    }
                 },
                 {
                     "name": "Digitraffic",
@@ -259,7 +265,13 @@
                         "Real-time digital traffic perception and data exchange",
                         "Link V2X software-defined communication platform",
                         "Open standards, interoperability and C-ITS security"
-                    ]
+                    ],
+                    "featuredVideo": {
+                        "title": "See Digitraffic in action",
+                        "url": "https://www.youtube.com/watch?v=BO5I8pRqUg4",
+                        "thumbnailSrc": "/images/partners/digitraffic-video-thumb.jpg",
+                        "thumbnailAlt": "Digitraffic digital traffic perception technology demonstration"
+                    }
                 }
             ]
         },

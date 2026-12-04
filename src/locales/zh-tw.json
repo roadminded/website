@@ -244,7 +244,13 @@
                         "AI 輔助缺陷偵測與維護優先排序",
                         "即時與歷史基礎設施分析",
                         "行動式現地資料蒐集與資產盤點"
-                    ]
+                    ],
+                    "featuredVideo": {
+                        "title": "觀看 ScanwAi 技術展示",
+                        "url": "https://www.youtube.com/watch?v=kITHz4wagD0",
+                        "thumbnailSrc": "/images/partners/scanwai-video-thumb.jpg",
+                        "thumbnailAlt": "ScanwAi 基礎設施智慧化技術展示"
+                    }
                 },
                 {
                     "name": "Digitraffic",
@@ -259,7 +265,13 @@
                         "即時數位交通感知與資料交換",
                         "Link V2X 軟體定義通訊平台",
                         "開放標準、互通性與 C-ITS 資訊安全"
-                    ]
+                    ],
+                    "featuredVideo": {
+                        "title": "觀看 Digitraffic 技術展示",
+                        "url": "https://www.youtube.com/watch?v=BO5I8pRqUg4",
+                        "thumbnailSrc": "/images/partners/digitraffic-video-thumb.jpg",
+                        "thumbnailAlt": "Digitraffic 數位交通感知技術展示"
+                    }
                 }
             ]
         },
