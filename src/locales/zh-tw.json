@@ -223,47 +223,50 @@
             ]
         },
         "partners": {
-            "title": "亞太地區策略合作夥伴",
-            "description": "除了自有軟體與技術服務之外，RoadMinded Systems 亦在亞太市場代表特定歐洲技術合作夥伴，提供先進的 AI 基礎設施維護與 V2X 連網解決方案。",
-            "representedLabel": "台灣與亞太地區合作代表",
+            "title": "技術合作夥伴",
+            "introduction": [
+                "除了自有軟體產品與技術服務之外，RoadMinded Systems 也與特定歐洲技術合作夥伴協作，為台灣及亞太地區提供相輔相成的解決方案。",
+                "這些合作關係延伸了我們在 AI 驅動基礎設施智慧化、聯網運輸及合作式智慧型運輸系統（C-ITS）領域的能力。"
+            ],
+            "capabilitiesLabel": "專業能力",
             "websiteButton": "前往網站",
             "items": [
                 {
-                    "name": "ScanwAi – AI-Powered Infrastructure Intelligence",
+                    "name": "ScanwAi",
+                    "technologyFocus": "AI 驅動的基礎設施智慧化",
                     "logoSrc": "/logos/scanwai-1.png",
                     "logoAlt": "ScanwAi Logo",
                     "logoClassName": "h-10 md:h-12",
                     "website": "https://scanwai.com",
-                    "description": "利用 AI 提供道路與機場基礎設施維護、狀況監測及資料導向決策支援。",
+                    "description": "將基礎設施資料轉化為可執行的洞察，支援更安全、更智慧且更有效率的道路與機場維護。",
                     "bullets": [
-                        "AI 輔助道路與基礎設施狀況監測",
-                        "早期缺陷偵測與維護工作優先排序",
+                        "AI 驅動的道路與基礎設施狀況監測",
+                        "AI 輔助缺陷偵測與維護優先排序",
                         "即時與歷史基礎設施分析",
-                        "行動式現地資料蒐集與資產盤點",
-                        "支援更安全且更有效率的維護決策"
+                        "行動式現地資料蒐集與資產盤點"
                     ]
                 },
                 {
-                    "name": "Digitraffic – Connected Mobility & V2X",
+                    "name": "Digitraffic",
+                    "technologyFocus": "聯網運輸與 V2X",
                     "logoSrc": "/logos/digitraffic.png",
                     "logoAlt": "Digitraffic Logo",
                     "logoClassName": "h-8 md:h-10",
                     "website": "https://digitraffic.se",
-                    "description": "提供以標準為基礎的聯網與協同運輸軟體及專業能力，串聯車輛、道路基礎設施、主管機關與智慧城市。",
+                    "description": "透過以標準為基礎的軟體，連結車輛、道路基礎設施與交通管理系統，支援合作式及聯網運輸。",
                     "bullets": [
-                        "C-ITS 與聯網運輸軟體及專業服務",
+                        "合作式智慧型運輸系統（C-ITS）",
                         "即時數位交通感知與資料交換",
-                        "Link V2X 軟體定義 V2X 通訊平台",
-                        "開放標準、互通性與 C-ITS 資訊安全",
-                        "聯網與自動化運輸服務的開發工具"
+                        "Link V2X 軟體定義通訊平台",
+                        "開放標準、互通性與 C-ITS 資訊安全"
                     ]
                 }
             ]
         },
         "cta": {
-            "title": "正在開發或現代化您的交通系統？",
-            "description": "告訴我們您的營運環境、既有系統與目標，我們可以一起評估實際可行的推動方式。",
-            "button": "聯絡我們"
+            "title": "攜手打造更智慧的交通解決方案",
+            "description": "無論您需要軟體解決方案、技術專業、系統整合或新的技術合作機會，RoadMinded Systems 都能協助將您的需求轉化為實際可行的解決方案。",
+            "button": "洽談您的專案"
         }
     },
     "aboutPage": {

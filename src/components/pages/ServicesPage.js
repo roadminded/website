@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { BarChart3, Server, Layers } from "lucide-react";
+import { BarChart3, Server, Layers, Play } from "lucide-react";
 
 const SERVICE_ICONS = [Server, Layers];
 
@@ -193,24 +193,25 @@ export default function ServicesPage({
                         {content.partners.title}
                     </h2>
 
-                    <p className="mt-4 max-w-3xl opacity-80">
-                        {content.partners.description}
-                    </p>
+                    <div className="mt-5 max-w-4xl space-y-3 opacity-80">
+                        {content.partners.introduction.map((paragraph) => (
+                            <p key={paragraph}>{paragraph}</p>
+                        ))}
+                    </div>
 
                     <div className="mt-10 grid grid-cols-1 lg:grid-cols-2 gap-6">
                         {content.partners.items.map((partner) => (
                             <div
                                 key={partner.name}
-                                className="card bg-base-100 border border-base-300 shadow-sm"
+                                className="card h-full overflow-hidden bg-base-100 border border-base-300 shadow-sm"
                             >
-                                <div className="card-body">
-                                    <div className="flex items-center justify-between gap-6">
+                                <div className="card-body flex h-full flex-col p-6 md:p-8">
+                                    <div className="flex min-h-14 items-center">
                                         <a
                                             href={partner.website}
                                             target="_blank"
                                             rel="noopener noreferrer"
-                                            aria-label={`Visit ${partner.name} website`}
-                                            className="inline-block hover:opacity-80 transition-opacity"
+                                            className="inline-block rounded-md transition-opacity hover:opacity-80 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
                                         >
                                             <Image
                                                 src={partner.logoSrc}
@@ -220,28 +221,84 @@ export default function ServicesPage({
                                                 className={`${partner.logoClassName} w-auto object-contain`}
                                             />
                                         </a>
-
-
-                                        <div className="text-xs opacity-60 text-right">
-                                            {content.partners.representedLabel}
-                                        </div>
                                     </div>
 
-                                    <h3 className="mt-2 text-xl font-bold">
-                                        {partner.name}
-                                    </h3>
+                                    <div className="mt-6 flex-1">
+                                        <h3 className="text-2xl font-semibold">
+                                            {partner.name}
+                                        </h3>
 
-                                    <p className="opacity-80">
-                                        {partner.description}
-                                    </p>
+                                        <p className="mt-2 text-sm font-medium text-primary">
+                                            {partner.technologyFocus}
+                                        </p>
 
-                                    <ul className="mt-3 list-disc pl-5 space-y-2 opacity-80 text-sm">
-                                        {partner.bullets.map((bullet) => (
-                                            <li key={bullet}>{bullet}</li>
-                                        ))}
-                                    </ul>
+                                        <p className="mt-5 leading-relaxed opacity-80">
+                                            {partner.description}
+                                        </p>
 
-                                    <div className="mt-4">
+                                        <p className="mt-6 text-sm font-medium uppercase tracking-wide opacity-60">
+                                            {content.partners.capabilitiesLabel}
+                                        </p>
+
+                                        <ul className="mt-2 list-disc pl-5 space-y-2 opacity-80 text-sm">
+                                            {partner.bullets.map((bullet) => (
+                                                <li key={bullet}>{bullet}</li>
+                                            ))}
+                                        </ul>
+                                    </div>
+
+                                    {partner.featuredVideo && (
+                                        <div className="mt-7">
+                                            <a
+                                                href={partner.featuredVideo.url}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="group block rounded-xl focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-primary"
+                                            >
+                                                <div className="relative aspect-video overflow-hidden rounded-xl border border-base-300 bg-base-200 shadow-sm transition duration-200 group-hover:-translate-y-0.5 group-hover:shadow-md">
+                                                    <Image
+                                                        src={partner.featuredVideo.thumbnailSrc}
+                                                        alt={partner.featuredVideo.thumbnailAlt}
+                                                        width={1280}
+                                                        height={720}
+                                                        sizes="(min-width: 1024px) 520px, (min-width: 768px) 680px, 100vw"
+                                                        className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.02]"
+                                                    />
+                                                    <div className="absolute inset-0 bg-black/20 transition-colors group-hover:bg-black/30" />
+                                                    <span className="absolute inset-0 flex items-center justify-center">
+                                                        <span className="flex h-14 w-14 items-center justify-center rounded-full bg-white/95 text-black shadow-lg transition-transform duration-200 group-hover:scale-105">
+                                                            <Play
+                                                                aria-hidden="true"
+                                                                className="ml-0.5 h-6 w-6 fill-current"
+                                                            />
+                                                        </span>
+                                                    </span>
+                                                </div>
+                                                <p className="mt-3 text-sm font-medium leading-snug">
+                                                    {partner.featuredVideo.title}
+                                                </p>
+                                            </a>
+
+                                            {partner.featuredVideo.additionalVideos?.length > 0 && (
+                                                <ul className="mt-3 space-y-2">
+                                                    {partner.featuredVideo.additionalVideos.map((video) => (
+                                                        <li key={video.url}>
+                                                            <a
+                                                                href={video.url}
+                                                                target="_blank"
+                                                                rel="noopener noreferrer"
+                                                                className="text-sm link link-hover focus-visible:rounded-sm focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                                                            >
+                                                                {video.title}
+                                                            </a>
+                                                        </li>
+                                                    ))}
+                                                </ul>
+                                            )}
+                                        </div>
+                                    )}
+
+                                    <div className="mt-auto pt-7">
                                         <a
                                             href={partner.website}
                                             target="_blank"

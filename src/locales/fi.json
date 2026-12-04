@@ -223,47 +223,50 @@
             ]
         },
         "partners": {
-            "title": "Strategiset teknologiakumppanit Aasian-Tyynenmeren alueella",
-            "description": "Omien ohjelmistojemme ja teknisten palveluidemme lisäksi RoadMinded Systems edustaa valittuja eurooppalaisia teknologiakumppaneita Aasian-Tyynenmeren markkinoilla AI-pohjaisen infrastruktuurin kunnossapidon ja V2X-ratkaisujen alueilla.",
-            "representedLabel": "Edustamme Taiwanissa ja Aasian-Tyynenmeren alueella",
+            "title": "Teknologiakumppanuudet",
+            "introduction": [
+                "Omien ohjelmistotuotteidensa ja teknisten palveluidensa rinnalla RoadMinded Systems tekee yhteistyötä valittujen eurooppalaisten teknologiakumppaneiden kanssa tuottaakseen täydentäviä ratkaisuja Taiwanissa ja Aasian-Tyynenmeren alueella.",
+                "Nämä kumppanuudet täydentävät osaamistamme tekoälypohjaisessa infrastruktuuriälykkyydessä, yhdistetyssä liikkuvuudessa ja yhteistyöhön perustuvissa älykkäissä liikennejärjestelmissä (C-ITS)."
+            ],
+            "capabilitiesLabel": "Ominaisuudet",
             "websiteButton": "Tutustu verkkosivuun",
             "items": [
                 {
-                    "name": "ScanwAi – AI-Powered Infrastructure Intelligence",
+                    "name": "ScanwAi",
+                    "technologyFocus": "Tekoälypohjainen infrastruktuuriäly",
                     "logoSrc": "/logos/scanwai-1.png",
                     "logoAlt": "ScanwAi-logo",
                     "logoClassName": "h-10 md:h-12",
                     "website": "https://scanwai.com",
-                    "description": "Tekoälypohjaista infrastruktuuritietoa tie- ja lentoasemaympäristöjen kunnossapitoon, kuntoseurantaan ja tietopohjaiseen päätöksentekoon.",
+                    "description": "Muunna infrastruktuuridata toimiviksi oivalluksiksi, jotka tukevat turvallisempaa, älykkäämpää ja tehokkaampaa tie- ja lentokenttäinfrastruktuurin kunnossapitoa.",
                     "bullets": [
-                        "Tekoälyavusteinen teiden ja infrastruktuurin kuntoseuranta",
-                        "Vaurioiden varhainen tunnistaminen ja kunnossapidon priorisointi",
+                        "Tekoälypohjainen teiden ja infrastruktuurin kuntoseuranta",
+                        "Tekoälyavusteinen vaurioiden tunnistus ja kunnossapitotoimien priorisointi",
                         "Reaaliaikainen ja historiallinen infrastruktuurianalytiikka",
-                        "Mobiili kenttätiedon keruu ja omaisuustiedon inventointi",
-                        "Päätöksenteon tuki turvallisempaan ja tehokkaampaan kunnossapitoon"
+                        "Mobiili kenttätiedon keruu ja omaisuusinventointi"
                     ]
                 },
                 {
-                    "name": "Digitraffic – Connected Mobility & V2X",
+                    "name": "Digitraffic",
+                    "technologyFocus": "Verkottunut liikkuvuus ja V2X",
                     "logoSrc": "/logos/digitraffic.png",
                     "logoAlt": "Digitraffic-logo",
                     "logoClassName": "h-8 md:h-10",
                     "website": "https://digitraffic.se",
-                    "description": "Standardipohjaisia ohjelmistoja ja osaamista verkottuneeseen ja yhteistoiminnalliseen liikenteeseen yhdistäen ajoneuvot, tieinfrastruktuurin, viranomaiset ja älykkäät kaupungit.",
+                    "description": "Yhdistä ajoneuvot, tieinfrastruktuuri ja liikenteenhallintajärjestelmät standardipohjaisilla ohjelmistoratkaisuilla yhteistyöhön perustuvaa ja verkottunutta liikkuvuutta varten.",
                     "bullets": [
-                        "C-ITS- ja verkottuneen liikenteen ohjelmistot ja asiantuntemus",
+                        "Yhteistyöhön perustuvat älykkäät liikennejärjestelmät (C-ITS)",
                         "Reaaliaikainen digitaalinen liikennetilannekuva ja tiedonvaihto",
-                        "Link V2X -ohjelmistopohjainen V2X-viestintäalusta",
-                        "Avoimet standardit, yhteentoimivuus ja C-ITS-tietoturva",
-                        "Kehittäjätyökalut verkottuneen ja automatisoidun liikenteen palveluihin"
+                        "Link V2X -ohjelmistomääritelty viestintäalusta",
+                        "Avoimet standardit, yhteentoimivuus ja C-ITS-tietoturva"
                     ]
                 }
             ]
         },
         "cta": {
-            "title": "Kehitätkö tai uudistatko liikennejärjestelmiä?",
-            "description": "Kerro operatiivisesta ympäristöstäsi, järjestelmistäsi ja tavoitteistasi, niin voimme yhdessä hahmottaa käytännöllisen etenemistavan.",
-            "button": "Ota yhteyttä"
+            "title": "Rakennetaan yhdessä älykkäämpiä liikenneratkaisuja",
+            "description": "Tarvitsitpa ohjelmistoratkaisuja, teknistä osaamista, järjestelmäintegraatiota tai uusia teknologiamahdollisuuksia, RoadMinded Systems auttaa muuttamaan tarpeesi käytännön ratkaisuiksi.",
+            "button": "Keskustele projektistasi"
         }
     },
     "aboutPage": {
