@@ -1,7 +1,7 @@
 {
     "home": {
         "metadata": {
-            "description": "RoadMinded Systems kehittää standardipohjaisia älyliikenteen ohjelmistoja, Tunnelimestari-liikenteenhallinnan analytiikkapalvelua sekä teknisiä ratkaisuja Euroopan ja Aasian-Tyynenmeren markkinoille."
+            "description": "RoadMinded Systems kehittää standardipohjaisia ITS-ohjelmistoja, Tunnelimestari-liikenteen analytiikka-alustaa, dataintegraatioita ja tekoälyavusteisia analyysiratkaisuja Eurooppaan ja Aasian-Tyynenmeren alueelle."
         },
         "hero": {
             "eyebrow": "Standardipohjaiset ITS-ohjelmistot • Eurooppa & Aasia-Tyynimeri",
@@ -14,12 +14,12 @@
             "eyebrow": "Esittelyssä",
             "title": "Tunnelimestari",
             "subtitle": "Tunnelien operoinnin tilannekuva ja analytiikka",
-            "description": "Tunnelimestari kokoaa reaaliaikaisen ja historiallisen liikenteenhallintadatan yhteen analyysinäkymään ja auttaa ymmärtämään liikenteen ohjaustoimenpiteitä, tapahtumia ja muuttuvia olosuhteita tie- ja tunneliympäristöissä.",
+            "description": "Tunnelimestari yhdistää reaaliaikaisen ja historiallisen liikenteenhallintadatan, datafuusion sekä tekoälyavusteisen analytiikan yhdeksi operatiiviseksi analytiikka-alustaksi. Se auttaa tieviranomaisia ja tunnelioperaattoreita ymmärtämään liikennetilanteita, tapahtumia ja liikenteen ohjaustoimenpiteitä.",
             "bullets": [
-                "VMS-opasteiden reaaliaikainen ja historiallinen seuranta",
-                "Liikennetiedotteiden historia ja muutokset",
-                "Historiallisten tilanteiden tarkastelu",
-                "Liikenteenhallinnan raportointi ja tilastot"
+                "Liikennetilanteiden reaaliaikainen ja historiallinen seuranta",
+                "VMS-, liikennenopeus-, liikennetiedote- ja tietyötiedot",
+                "Datafuusio ja tapahtuma-analyysi",
+                "Tekoälyavusteinen liikennetilanteiden analysointi ja raportointi"
             ],
             "primaryButton": "Tutustu Tunnelimestariin",
             "loginButton": "Kirjaudu"
@@ -31,10 +31,12 @@
             "items": [
                 {
                     "title": "Liikenne- ja tunnelianalytiikka",
-                    "description": "Analytiikkaa ja päätöksenteon tukea tunneli- ja tieoperaattoreille sekä liikenteenhallintakeskuksille.",
+                    "description": "Liikenteen operatiivista analytiikkaa, datafuusiota ja tekoälyavusteista päätöksenteon tukea tie- ja tunnelioperaattoreille sekä liikenteenhallintakeskuksille.",
                     "bullets": [
-                        "VMS-opasteiden reaaliaikainen ja historiallinen analytiikka",
-                        "Tapahtuma- ja jälkianalyysi",
+                        "Liikennetilanteiden reaaliaikainen ja historiallinen analytiikka",
+                        "VMS-, LAM-nopeus- ja liikennetapahtumadata",
+                        "Datafuusio ja historiallinen tapahtumatarkastelu",
+                        "Tekoälyavusteinen tilanneanalyysi ja raportointi",
                         "Standardipohjaiset integraatiot (esim. JSON, DATEX II, OpenLR)",
                         "Pilvipohjainen ja skaalautuva arkkitehtuuri"
                     ]
@@ -96,13 +98,13 @@
     },
     "tunnelmaster": {
         "metadata": {
-            "description": "Tunnelimestari tarjoaa liikenteen ja tunnelitoimintojen tilannekuvaa ja analytiikkaa reaaliaikaisen ja historiallisen operatiivisen datan avulla."
+            "description": "Tunnelimestari yhdistää reaaliaikaisen ja historiallisen liikennedatan, datafuusion, tapahtumaanalyysin sekä tekoälyavusteiset tilannekoosteet tie- ja tunnelitoimintojen tueksi."
         },
         "hero": {
             "eyebrow": "Tuote",
             "title": "Tunnelimestari",
             "subtitle": "Tunnelien operoinnin tilannekuva ja analytiikka",
-            "description": "Tunnelimestari on tuotantokäytössä Suomessa. Palvelu yhdistää vaihtuvien liikennemerkkien (VMS) reaaliaikaisia ja saatavilla olevia historiatietoja sekä liikennetiedotteiden historiaa, mikä auttaa tieviranomaisia ja tunnelioperaattoreita tarkastelemaan liikenteenhallinnan tilanteita ja niiden kehitystä.",
+            "description": "Tunnelimestari on tuotantokäytössä Suomessa. Se yhdistää reaaliaikaisen ja historiallisen liikennetilannekuvan, datafuusion sekä tekoälyavusteisen analytiikan, jotta tieviranomaiset ja tunnelioperaattorit voivat ymmärtää liikenneolosuhteita, tapahtumia ja liikenteen ohjaustoimenpiteitä.",
             "demoButton": "Pyydä esittely",
             "loginButton": "Kirjaudu",
             "imageAlt": "Tunnelimestarin liikenteen ja tunnelitoimintojen analyysinäkymä"
@@ -110,26 +112,34 @@
         "challenge": {
             "eyebrow": "Operatiivinen haaste",
             "title": "Mitä tapahtui ja miten liikennettä ohjattiin",
-            "paragraph1": "Liikenteenhallintaympäristöt tuottavat paljon operatiivista dataa, mutta opasteiden, liikennetilanteen ja tapahtumien kehityksen ymmärtäminen ajan kuluessa voi olla vaikeaa.",
-            "paragraph2": "Tunnelimestari kokoaa tämän tiedon yhteen ja tukee jälkianalyysiä, operatiivista tarkastelua ja toiminnan jatkuvaa kehittämistä.",
+            "paragraph1": "Liikenteenhallintaympäristöt tuottavat VMS-, liikennenopeus-, liikennetiedote- ja tietyödataa erillisinä tietovirtoina. Näiden lähteiden tarkastelu erikseen voi vaikeuttaa tilanteen kehityksen ja liikenteen ohjaustoimenpiteiden ymmärtämistä.",
+            "paragraph2": "Tunnelimestari kokoaa käytettävissä olevan datan yhteiselle aikajanalle historiallisen tilannekuvan, operatiivisen analyysin, raportoinnin ja jatkuvan kehittämisen tueksi. Ominaisuuksien saatavuus riippuu tietolähteistä ja tunneliympäristöstä.",
             "cardTitle": "Reaaliaikaisesta tilanteesta historialliseen kokonaiskuvaan",
-            "cardText": "Pelkkään nykytilanteeseen keskittymisen sijaan Tunnelimestari mahdollistaa liikenteenhallinnan toimenpiteiden ja olosuhteiden muutosten tarkastelun ajan kuluessa — esimerkiksi vaihtuvien opasteiden (VMS) tilojen tarkastelun ennen tapahtumaa, sen aikana ja sen jälkeen."
+            "cardText": "Tarkastele, miten liikenneolosuhteet, tapahtumat ja liikenteenhallinnan toimenpiteet kehittyivät ennen tapahtumaa, sen aikana ja sen jälkeen. Tunnelimestari yhdistää VMS-tilat, liikennenopeudet, liikennetiedotteet ja tietyötiedot, kun kyseiset lähteet ovat käytettävissä."
         },
         "capabilities": {
             "eyebrow": "Ominaisuudet",
             "title": "Operatiivista tietoa liikenteenhallintadatasta",
             "items": [
                 {
-                    "title": "VMS-opasteiden reaaliaikainen ja historiallinen seuranta",
-                    "description": "Tarkastele valitun tie- tai tunnelialueen vaihtuvien opasteiden (VMS) nykyisiä ja historiallisia tiloja."
+                    "title": "Reaaliaikainen ja historiallinen tilannekuva",
+                    "description": "Tarkastele nykyisiä ja historiallisia liikenteenhallinnan tilanteita, kuten VMS-tiloja, liikennenopeuksia, liikennetiedotteita ja tietyötä, kun tiedot ovat saatavilla."
                 },
                 {
-                    "title": "Liikennetiedotteiden historia",
-                    "description": "Tarkastele tallennettuja liikennetiedotteita ja niiden muutoksia tapahtumien jälkikäteistä analysointia varten."
+                    "title": "Liikennenopeuksien analytiikka",
+                    "description": "Tutki reaaliaikaisia ja saatavilla olevia historiallisia LAM-nopeustietoja muuttuvien liikenneolosuhteiden ja ruuhkien ymmärtämiseksi."
                 },
                 {
-                    "title": "Historiallisten tilanteiden tarkastelu",
-                    "description": "Valitse aiempi ajankohta ja tarkastele sen saatavilla olevia VMS-tiloja ja liikennetiedotteita."
+                    "title": "Datafuusio",
+                    "description": "Analysoi VMS-tiloja, liikennenopeuksia, liikennetiedotteita ja tietyötietoja yhteisellä aikajanalla sekä suunnittain tuetuilla tunnelialueilla."
+                },
+                {
+                    "title": "Tekoälyavusteinen tilanneanalyysi",
+                    "description": "Muodosta valituista liikennetilanteista tekoälyavusteisia yhteenvetoja yhdistetyn operatiivisen datan avulla. Tunnin ja 24 tunnin analyysijaksot tukevat tapahtumien tarkastelua sekä olennaisten ilmiöiden ja yhteyksien tunnistamista."
+                },
+                {
+                    "title": "Historiallinen tapahtuma-analyysi",
+                    "description": "Tarkastele liikenneolosuhteiden, tapahtumien ja liikenteenhallinnan toimenpiteiden kehitystä ennen häiriötä, sen aikana ja sen jälkeen."
                 },
                 {
                     "title": "Raportointi ja tilastot",
@@ -152,13 +162,17 @@
             "eyebrow": "Data ja integraatiot",
             "title": "Rakennettu olemassa olevan liikennedatan ympärille",
             "tags": [
+                "VMS",
+                "LAM-nopeustiedot",
+                "Liikennetiedotteet",
+                "Tietyöt",
                 "REST-rajapinnat",
                 "JSON",
                 "DATEX II",
                 "Avoin liikennedata"
             ],
-            "paragraph1": "Tunnelimestari on suunniteltu hyödyntämään olemassa olevia liikenteenhallinnan ja liikenteen tietolähteitä sen sijaan, että se muodostaisi uuden erillisen operatiivisen järjestelmän.",
-            "paragraph2": "Dataa voidaan integroida rajapintojen ja standardipohjaisten liityntöjen kautta, jolloin eri lähteistä tulevaa tietoa voidaan analysoida yhteisessä operatiivisessa kontekstissa."
+            "paragraph1": "Tunnelimestari on suunniteltu yhdistämään olemassa olevia liikenteenhallinnan ja liikenteen tietolähteitä uuden erillisen operatiivisen järjestelmän sijaan.",
+            "paragraph2": "VMS-tiloja, LAM-nopeusmittauksia, liikennetiedotteita ja tietyötietoja voidaan integroida rajapintojen ja standardipohjaisten liityntöjen kautta, kun tiedot ovat saatavilla. Yhteinen aikajana tukee operatiivista ja historiallista analysointia liikenteenohjausjärjestelmiä korvaamatta."
         },
         "cta": {
             "title": "Kiinnostuitko Tunnelimestarista?",
@@ -182,13 +196,17 @@
             "sectionTitle": "Liikenteen operatiivisen analytiikan tuotteemme",
             "title": "Tunnelimestari",
             "subtitle": "Tunnel Operations Intelligence",
-            "description": "Tunnelimestari tarjoaa tunnelioperaattoreille, liikenteenhallintakeskuksille ja tieviranomaisille operatiivista tilannekuvaa ja analytiikkaa yhdistämällä reaaliaikaisen ja historiallisen liikenteenhallintadatan samaan näkymään.",
+            "description": "Tunnelimestari tarjoaa tunnelioperaattoreille, liikenteenhallintakeskuksille ja tieviranomaisille operatiivista analytiikkaa, joka yhdistää reaaliaikaisen ja historiallisen liikennedatan, datafuusion sekä kehittyvän tekoälyavusteisen analyysituen.",
             "capabilitiesLabel": "Ominaisuudet",
             "bullets": [
-                "VMS-opasteiden reaaliaikainen ja historiallinen seuranta",
-                "Liikennetiedotteiden historia ja muutokset",
-                "Historiallisten tilanteiden tarkastelu",
-                "Liikenteenhallinnan raportointi ja tilastot"
+                "Liikennetilanteiden reaaliaikainen ja historiallinen seuranta",
+                "Pysyvä VMS-historiadata",
+                "Reaaliaikaiset ja historialliset LAM-nopeustiedot",
+                "Liikennetiedotteiden ja tietyöiden historia",
+                "VMS-, nopeus-, liikennetiedote- ja tietyödatan datafuusio",
+                "Suuntakohtainen analyysi tuetuilla tunnelialueilla",
+                "Tekoälyavusteiset tunnin ja 24 tunnin tilanneyhteenvedot",
+                "Historiallinen tapahtumatarkastelu, raportointi ja operatiivinen analyysi"
             ],
             "button": "Tutustu Tunnelimestariin"
         },
@@ -283,19 +301,19 @@
     },
     "aboutPage": {
         "metadata": {
-            "description": "Tutustu RoadMinded Systemsiin, suomalaiseen ITS-ohjelmistoyritykseen, joka yhdistää liikennealan osaamisen, modernin ohjelmistokehityksen ja avoimet standardit Euroopassa ja Aasian-Tyynenmeren alueella."
+            "description": "RoadMinded Systems kehittää omia ITS-ohjelmistotuotteita sekä tarjoaa liikennedatan integrointia, tekoälyavusteista analytiikkaa ja teknisiä palveluita Euroopassa ja Aasian-Tyynenmeren alueella."
         },
         "hero": {
             "eyebrow": "Meistä",
             "title": "Riippumatonta ohjelmistokehitystä ja teknistä asiantuntijatyötä älykkään liikenteen järjestelmiin",
-            "description": "RoadMinded Systems yhdistää liikennealan osaamisen moderniin ohjelmistokehitykseen ja avoimiin standardeihin. Tuemme liikenteen toimijoita, viranomaisia ja teknologiayrityksiä järjestelmien suunnittelussa, kehittämisessä ja parantamisessa turvallisemman, tehokkaamman ja kestävämmän liikenteen tueksi."
+            "description": "RoadMinded Systems kehittää omia liikenneohjelmistotuotteita ja yhdistää ITS-osaamisen, liikennedatan integroinnin, modernin ohjelmistokehityksen sekä tekoälyavusteisen analytiikan."
         },
         "who": {
             "title": "Keitä olemme",
-            "description": "RoadMinded Systems on ohjelmistokeskeinen yritys, joka toimii älykkään liikenteen järjestelmien (ITS) ja modernin digitaalisen infrastruktuurin rajapinnassa.",
+            "description": "RoadMinded Systems on riippumaton ohjelmistoyritys, joka kehittää omia tuotteita ja teknisiä palveluita älykkään liikenteen järjestelmiin (ITS) sekä moderniin digitaaliseen infrastruktuuriin.",
             "bullets": [
                 "Kokemusta viranomaisista, tieoperaattoreista ja liikenteenhallintakeskuksista",
-                "Pilvipohjainen ohjelmistokehitys liikenneympäristöihin",
+                "Oma tuotekehitys, liikennedatan integrointi ja tekoälyavusteinen analytiikka",
                 "Avoimet standardit ja yhteentoimivuus arkkitehtuurin lähtökohtina"
             ],
             "closing": "Työskentelemme liikenteen toimijoiden ja teknologiayritysten kanssa suunnitellen kestäviä, standardipohjaisia järjestelmiä, jotka integroituvat olemassa oleviin liikennejärjestelmäympäristöihin."

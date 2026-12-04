@@ -1,7 +1,7 @@
 {
     "home": {
         "metadata": {
-            "description": "RoadMinded Systems develops standards-based ITS software, TunnelMaster traffic operations intelligence and technical solutions for Europe and Asia-Pacific."
+            "description": "RoadMinded Systems develops standards-based ITS software, TunnelMaster traffic operations intelligence, data integration and AI-assisted analytical solutions for Europe and Asia-Pacific."
         },
         "hero": {
             "eyebrow": "Standards-Based ITS Software • Europe & Asia-Pacific",
@@ -14,12 +14,12 @@
             "eyebrow": "Featured product",
             "title": "TunnelMaster",
             "subtitle": "Tunnel Operations Intelligence",
-            "description": "TunnelMaster brings real-time and historical traffic management data into one analytical view, helping operators understand traffic control actions, incidents and changing conditions across road and tunnel environments.",
+            "description": "TunnelMaster combines real-time and historical traffic management data, multi-source data fusion and AI-assisted analysis in one operational intelligence platform, helping road authorities and tunnel operators understand traffic situations, incidents and traffic control actions.",
             "bullets": [
-                "Real-time and historical VMS monitoring",
-                "Traffic announcement history and updates",
-                "Historical situation review",
-                "Traffic management reporting and statistics"
+                "Real-time and historical traffic situation monitoring",
+                "VMS, traffic speed, traffic announcement and roadwork data",
+                "Multi-source data fusion and incident analysis",
+                "AI-assisted traffic situation analysis and reporting"
             ],
             "primaryButton": "Explore TunnelMaster",
             "loginButton": "Login"
@@ -31,10 +31,12 @@
             "items": [
                 {
                     "title": "Transport & Tunnel Intelligence",
-                    "description": "Analytics and decision-support for tunnel and highway operators as well as traffic management centres.",
+                    "description": "Traffic operations intelligence, multi-source data fusion and AI-assisted analytical support for road and tunnel operators and traffic management centres.",
                     "bullets": [
-                        "Real-time and historical Variable Message Sign (VMS) analytics",
-                        "Incident and post-incident analysis",
+                        "Real-time and historical traffic situation analytics",
+                        "VMS, LAM traffic speed and traffic event data",
+                        "Multi-source data fusion and incident review",
+                        "AI-assisted situation analysis and reporting",
                         "Standards-based integrations (e.g. JSON, DATEX II, OpenLR)",
                         "Cloud-native and scalable architecture"
                     ]
@@ -96,13 +98,13 @@
     },
     "tunnelmaster": {
         "metadata": {
-            "description": "TunnelMaster provides traffic and tunnel operations intelligence through real-time and historical operational data analysis."
+            "description": "TunnelMaster combines real-time and historical traffic data, multi-source data fusion, incident analysis and AI-assisted situation summaries for road and tunnel operations."
         },
         "hero": {
             "eyebrow": "Product",
             "title": "TunnelMaster",
             "subtitle": "Tunnel Operations Intelligence",
-            "description": "TunnelMaster is in operational use in Finland. It brings together real-time and available historical Variable Message Sign (VMS) data and traffic announcement records, helping road authorities and tunnel operators review traffic management situations and their development over time.",
+            "description": "TunnelMaster is in operational use in Finland. It combines real-time and historical traffic management situation data, multi-source data fusion and AI-assisted analysis to help road authorities and tunnel operators understand traffic conditions, incidents and traffic control actions.",
             "demoButton": "Request a demonstration",
             "loginButton": "Login",
             "imageAlt": "TunnelMaster traffic and tunnel operations dashboard"
@@ -110,26 +112,34 @@
         "challenge": {
             "eyebrow": "Operational challenge",
             "title": "Understand what happened and how traffic control responded",
-            "paragraph1": "Traffic management environments generate large amounts of operational data, but understanding how signs, traffic conditions and events developed over time can be difficult.",
-            "paragraph2": "TunnelMaster brings this information together to support retrospective analysis, operational review and continuous improvement.",
+            "paragraph1": "Traffic management environments generate separate streams of VMS, traffic speed, traffic announcement and roadwork data. Reviewing these sources in isolation can make it difficult to understand how a situation developed and how traffic control responded.",
+            "paragraph2": "TunnelMaster brings available data together on a common timeline for historical review, operational analysis, reporting and continuous improvement. Feature availability depends on the data sources and tunnel environment.",
             "cardTitle": "From live situation to historical context",
-            "cardText": "Instead of viewing only the current operational state, TunnelMaster makes it possible to review how traffic management actions and conditions changed over time — for example, by examining VMS states before, during and after an incident."
+            "cardText": "Review how traffic conditions, events and traffic management actions developed before, during and after an incident, using VMS states, traffic speeds, announcements and roadworks together where those sources are available."
         },
         "capabilities": {
             "eyebrow": "Capabilities",
             "title": "Operational insight from traffic management data",
             "items": [
                 {
-                    "title": "Real-time and historical VMS monitoring",
-                    "description": "Review current and historical Variable Message Sign states across the selected road or tunnel environment."
+                    "title": "Real-time and historical situation monitoring",
+                    "description": "Review current and historical traffic management situations, including Variable Message Sign states, traffic speeds, traffic announcements and roadworks where data is available."
                 },
                 {
-                    "title": "Traffic announcement history",
-                    "description": "Review recorded traffic announcements and their updates over time to support incident and post-event analysis."
+                    "title": "Traffic speed analytics",
+                    "description": "Explore real-time and available historical traffic speed data from automatic traffic measurement stations (LAM) to understand changing traffic conditions and congestion."
                 },
                 {
-                    "title": "Historical situation review",
-                    "description": "Select a past point in time to examine available VMS states and traffic announcement information."
+                    "title": "Multi-source data fusion",
+                    "description": "Analyse VMS states, traffic speeds, traffic announcements and roadworks together on a common timeline, with direction-specific analysis in supported tunnel areas."
+                },
+                {
+                    "title": "AI-assisted situation analysis",
+                    "description": "Generate AI-assisted summaries of selected traffic situations using combined operational data. One-hour and 24-hour analysis periods support incident review and help identify relevant patterns and relationships."
+                },
+                {
+                    "title": "Historical incident analysis",
+                    "description": "Review how traffic conditions, events and traffic management actions developed before, during and after an incident."
                 },
                 {
                     "title": "Reporting and statistics",
@@ -152,13 +162,17 @@
             "eyebrow": "Data and integration",
             "title": "Built around existing transport data",
             "tags": [
+                "VMS",
+                "LAM traffic speeds",
+                "Traffic announcements",
+                "Roadworks",
                 "REST APIs",
                 "JSON",
                 "DATEX II",
                 "Open transport data"
             ],
-            "paragraph1": "TunnelMaster is designed to work with existing traffic management and transport data sources rather than creating another isolated operational system.",
-            "paragraph2": "Data can be integrated through APIs and standards-based interfaces, enabling information from different sources to be analysed within a common operational context."
+            "paragraph1": "TunnelMaster is designed to combine existing traffic management and transport data sources rather than creating another isolated operational system.",
+            "paragraph2": "VMS states, LAM speed measurements, traffic announcements and roadworks can be integrated through APIs and standards-based interfaces where available. The resulting common timeline supports operational and historical analysis without replacing traffic control systems."
         },
         "cta": {
             "title": "Interested in TunnelMaster?",
@@ -182,13 +196,17 @@
             "sectionTitle": "Our transport intelligence platform",
             "title": "TunnelMaster",
             "subtitle": "Tunnel Operations Intelligence",
-            "description": "Operational intelligence for tunnel operators, traffic management centres and road authorities, combining real-time and historical traffic management data in one analytical view.",
+            "description": "Operational intelligence for tunnel operators, traffic management centres and road authorities, combining real-time and historical traffic data, multi-source data fusion and emerging AI-assisted analytical support in one platform.",
             "capabilitiesLabel": "Capabilities",
             "bullets": [
-                "Real-time and historical Variable Message Sign (VMS) monitoring",
-                "Traffic announcement history and updates",
-                "Historical situation review",
-                "Traffic management reporting and statistics"
+                "Real-time and historical traffic situation monitoring",
+                "Permanent historical Variable Message Sign (VMS) data",
+                "Real-time and historical LAM traffic speed data",
+                "Traffic announcement and roadwork history",
+                "VMS, speed, announcement and roadwork data fusion",
+                "Direction-specific analysis in supported tunnel areas",
+                "AI-assisted one-hour and 24-hour situation summaries",
+                "Historical incident review, reporting and operational analysis"
             ],
             "button": "Explore TunnelMaster"
         },
@@ -283,19 +301,19 @@
     },
     "aboutPage": {
         "metadata": {
-            "description": "Learn about RoadMinded Systems, a Finnish ITS software company combining transport expertise, modern software engineering and open standards across Europe and Asia-Pacific."
+            "description": "RoadMinded Systems develops its own ITS software products and provides transport data integration, AI-assisted analytics and technical services across Europe and Asia-Pacific."
         },
         "hero": {
             "eyebrow": "About",
             "title": "Independent Software and Technical Advisory for Intelligent Transport Systems",
-            "description": "RoadMinded Systems bridges transport domain expertise with modern software engineering and open standards. We support operators, authorities and technology providers in designing, building and improving systems that support safer, more efficient and sustainable transport operations."
+            "description": "RoadMinded Systems develops its own transport software products and combines ITS expertise with transport data integration, modern software engineering and AI-assisted analytics."
         },
         "who": {
             "title": "Who we are",
-            "description": "RoadMinded Systems is a software-led company operating at the intersection of Intelligent Transport Systems (ITS) and modern digital infrastructure.",
+            "description": "RoadMinded Systems is an independent software company developing its own products and technical services for Intelligent Transport Systems (ITS) and modern digital infrastructure.",
             "bullets": [
                 "Experience within public authorities, highway operators and traffic management centres",
-                "Cloud-native software engineering for transport environments",
+                "Own product development, transport data integration and AI-assisted analytics",
                 "Open standards and interoperability as core architectural principles"
             ],
             "closing": "We work with operators and technology providers to design resilient, standards-based systems that integrate seamlessly into existing transport ecosystems."

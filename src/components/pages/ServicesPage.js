@@ -205,7 +205,7 @@ export default function ServicesPage({
                                 key={partner.name}
                                 className="card h-full overflow-hidden bg-base-100 border border-base-300 shadow-sm"
                             >
-                                <div className="card-body flex h-full flex-col p-6 md:p-8">
+                                <div className="card-body flex h-full flex-col gap-0 p-5 md:p-6">
                                     <div className="flex min-h-14 items-center">
                                         <a
                                             href={partner.website}
@@ -223,24 +223,24 @@ export default function ServicesPage({
                                         </a>
                                     </div>
 
-                                    <div className="mt-6 flex-1">
+                                    <div className="mt-3 flex-1">
                                         <h3 className="text-2xl font-semibold">
                                             {partner.name}
                                         </h3>
 
-                                        <p className="mt-2 text-sm font-medium text-primary">
+                                        <p className="mt-1 text-sm font-medium text-primary">
                                             {partner.technologyFocus}
                                         </p>
 
-                                        <p className="mt-5 leading-relaxed opacity-80">
+                                        <p className="mt-3 leading-relaxed opacity-80">
                                             {partner.description}
                                         </p>
 
-                                        <p className="mt-6 text-sm font-medium uppercase tracking-wide opacity-60">
+                                        <p className="mt-4 text-sm font-medium uppercase tracking-wide opacity-60">
                                             {content.partners.capabilitiesLabel}
                                         </p>
 
-                                        <ul className="mt-2 list-disc pl-5 space-y-2 opacity-80 text-sm">
+                                        <ul className="mt-2 list-disc pl-5 space-y-1 opacity-80 text-sm">
                                             {partner.bullets.map((bullet) => (
                                                 <li key={bullet}>{bullet}</li>
                                             ))}
@@ -248,7 +248,7 @@ export default function ServicesPage({
                                     </div>
 
                                     {partner.featuredVideo && (
-                                        <div className="mt-7">
+                                        <div className="mt-4">
                                             <a
                                                 href={partner.featuredVideo.url}
                                                 target="_blank"
@@ -274,7 +274,7 @@ export default function ServicesPage({
                                                         </span>
                                                     </span>
                                                 </div>
-                                                <p className="mt-3 text-sm font-medium leading-snug">
+                                                <p className="mt-2 text-sm font-medium leading-snug">
                                                     {partner.featuredVideo.title}
                                                 </p>
                                             </a>
@@ -298,7 +298,7 @@ export default function ServicesPage({
                                         </div>
                                     )}
 
-                                    <div className="mt-auto pt-7">
+                                    <div className="mt-auto pt-4">
                                         <a
                                             href={partner.website}
                                             target="_blank"
